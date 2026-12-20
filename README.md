@@ -1,4 +1,4 @@
-<img width="803" height="581" alt="image" src="https://github.com/user-attachments/assets/308afb8c-b8b5-4899-b5c7-fecb4125e3b5" /># Ex05 Image Carousel
+
 ## Date:
 
 ## AIM
